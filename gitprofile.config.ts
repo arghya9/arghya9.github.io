@@ -17,7 +17,7 @@ const CONFIG = {
   base: '/',
   projects: {
     github: {
-      display: true, // Display GitHub projects?
+      display: false, // Display GitHub projects?
       header: 'GitHub Repositories',
       mode: 'automatic', // Mode can be: 'automatic' or 'manual'
       automatic: {
@@ -25,7 +25,7 @@ const CONFIG = {
         limit: 8, // How many projects to display.
         exclude: {
           forks: true, // Forked projects will not be displayed if set to true.
-          projects: [], // These projects will not be displayed. example: ['arifszn/my-project1', 'arifszn/my-project2']
+          projects: ['arghya9/wiredstar-privacy'], // These projects will not be displayed. example: ['arifszn/my-project1', 'arifszn/my-project2']
         },
       },
       manual: {
@@ -56,6 +56,12 @@ const CONFIG = {
           description:
             'Why it matters: accurate, hyper-local weather telemetry is essential for solar energy planning, smart automation, agriculture, and climate readiness where generic regional forecasts miss micro-climate shifts. Built a low-power, solar-powered IoT monitoring node combining multi-sensor fusion (DHT22 temperature/humidity, BMP280 barometric pressure, LDR irradiance) with on-device forecast logic, dual-API cross-validation (WeatherAPI & OpenWeather), instant Telegram bot alerts, and ThingSpeak cloud telemetry logging. Stack: ESP32, Arduino, REST APIs, IoT, Solar Electronics.',
           imageUrl: './projects/esp32-weather.png',
+          link: 'https://www.linkedin.com/in/arghya-sarkar-8940b795',
+        },
+        {
+          title: 'Chaos Logic — Automated Reels & Shorts Studio',
+          description:
+            'Why it matters: consistent daily short-form publishing across multiple social platforms requires scripting, voiceover, motion rendering, SEO, and scheduling every single day. Built an end-to-end automated vertical video (1080×1920) production and distribution studio that generates 20–30s animated reels with neural TTS voiceover, music, SFX, and AI-assisted SEO enrichment, then auto-publishes daily to YouTube Shorts, Instagram Reels, and Facebook Reels. Engineered rotating 7-day themed series, interactive Telegram approval/status alerts, PC heartbeat & watchdog monitoring, and automated cloud backup card generation. Stack: Python, Neural TTS, FFmpeg, HTML/GSAP Motion, YouTube/Meta APIs, Telegram Bot API.',
           link: 'https://www.linkedin.com/in/arghya-sarkar-8940b795',
         },
         {
